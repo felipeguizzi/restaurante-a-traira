@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurante A Traíra</title>
+<meta name="description" content="Restaurante A Traíra, em Aliança (PE), desde 1983. A traíra sem espinhas, peixes, carnes, caldinhos e petiscos. Peça pelo WhatsApp.">
+<link rel="canonical" href="https://restauranteatraira.netlify.app/">
+<link rel="icon" type="image/png" href="img/peixe.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<meta name="theme-color" content="#4d0811">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Restaurante A Traíra">
+<meta property="og:title" content="Restaurante A Traíra · Aliança, PE">
+<meta property="og:description" content="A traíra sem espinhas! Tradição desde 1983. Veja o cardápio e peça pelo WhatsApp (81) 98913-4165.">
+<meta property="og:url" content="https://restauranteatraira.netlify.app/">
+<meta property="og:image" content="https://restauranteatraira.netlify.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Restaurante A Traíra","url":"https://restauranteatraira.netlify.app/","image":"https://restauranteatraira.netlify.app/img/og.jpg","logo":"https://restauranteatraira.netlify.app/img/icone-512.png","telephone":"+55 81 98913-4165","servesCuisine":["Peixes","Frutos do mar","Comida regional nordestina"],"priceRange":"R$ 5 - R$ 220","paymentAccepted":"Pix, cartão de crédito, cartão de débito","foundingDate":"1983","founder":{"@type":"Person","name":"Sebastião Marques Pereira"},"address":{"@type":"PostalAddress","streetAddress":"Rua 8, 38, Vila da Cohab","addressLocality":"Aliança","addressRegion":"PE","postalCode":"55890-000","addressCountry":"BR"},"hasMenu":"https://restauranteatraira.netlify.app/#cardapio","sameAs":["https://www.instagram.com/restauranteatraira40/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm, regional: a family fish restaurant from the Mata Norte
+   IDEA the restaurant's own printed cardápio: wine-red striped fields, torn photo edges, dotted price leaders
+   PICTURE a stack of dish photos cut on a diagonal, like the menu pages, beside the white crowned-fish logo
+   COLOUR wine #6e0d1a dominant, white ground, logo blue #18a0dc as the sharp accent, WhatsApp green only on order buttons
+   TYPE Abril Fatface for names and titles + Montserrat for text and prices
+   LAYOUT laptop: logo + promise left, photo stack right, promo band under; phone: logo, photos, promo, then content */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#140a0c);
+--ink:light-dark(#1f1013,#f5ecec);
+--soft:light-dark(#6b5458,#c9b3b6);
+--card:light-dark(#fbf5f5,#1f1215);
+--line:light-dark(#ead9db,#3a2328);
+--wine:#6e0d1a;--wine2:#4d0811;
+--price:light-dark(#8a1020,#ff9aa6);
+--blue:light-dark(#0b7fb3,#4cc3f5);
+--zap:#1a8f4c}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Abril Fatface",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:24px}
+p{margin:0}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.stripes{background:repeating-linear-gradient(135deg,var(--wine) 0 26px,#650b17 26px 52px);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700;white-space:nowrap}
+.btn.zap{background:var(--zap);color:#fff}
+.btn.zap:hover{background:#147a40}
+.btn.ghost{border-color:#fff;color:#fff;background:transparent}
+.btn.ghost:hover{background:#ffffff1f}
+.btn.line{border-color:var(--price);color:var(--price);background:transparent}
+.btn:focus-visible,.nav a:focus-visible,.chip:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn svg{width:20px;height:20px;flex:none}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--wine2);color:#fff;padding:8px max(5vw,16px)}
+.top .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{height:40px;width:auto}
+.brand b{font-family:"Abril Fatface",serif;font-weight:400;font-size:24px;letter-spacing:.01em}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.nav a[aria-current=page]{background:#fff;color:var(--wine2)}
+.nav a:not([aria-current=page]):hover{background:#ffffff22}
+.top .btn{min-height:42px;padding:0 16px;font-size:15px}
+/* views */
+[data-view]{display:none}
+[data-view].on{display:block}
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .logo{width:min(400px,80%)}
+.hero h1{font-size:clamp(34px,4.6vw,54px);margin:28px 0 14px}
+.hero p{font-size:17px;max-width:34em;color:#f3dfe2}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.stack{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:clamp(300px,36vw,460px)}
+.stack img{width:100%;height:100%;object-fit:cover;border-radius:4px;box-shadow:0 10px 24px #0005}
+.stack img:first-child{grid-row:span 2;clip-path:polygon(0 0,100% 4%,96% 100%,0 96%)}
+.stack img:nth-child(2){clip-path:polygon(3% 6%,100% 0,100% 100%,0 92%)}
+.stack img:nth-child(3){clip-path:polygon(0 4%,97% 0,100% 94%,4% 100%)}
+.since{display:inline-block;margin-top:18px;font-size:14px;font-weight:600;color:#fff;border-top:1px solid #ffffff55;padding-top:10px}
+/* promo */
+.promo .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:stretch}
+.pcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pcard img{width:100%;height:100%;min-height:240px;object-fit:cover}
+.pcard .in{padding:24px;display:flex;flex-direction:column;gap:10px}
+.tag{align-self:flex-start;background:var(--blue);color:#fff;font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}
+.pcard h3{font-size:clamp(26px,3vw,34px)}
+.pcard .desc{color:var(--soft)}
+.pcard .price{font-size:30px;font-weight:700;color:var(--price);white-space:nowrap;margin-top:auto}
+.pcard .price small{font-size:15px;font-weight:600;color:var(--soft)}
+.week h2{margin-bottom:12px}
+.plead{color:var(--soft);margin-bottom:18px;max-width:34em}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.facts li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.facts li span{color:var(--soft)}
+.week{display:flex;flex-direction:column;justify-content:center}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+/* feature cards */
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.feat img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.feat div{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.feat p{color:var(--soft);font-size:15px}
+.feat .from{margin-top:auto;font-weight:700;color:var(--price)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+/* info strip */
+.info .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:24px;align-items:center}
+.info h3{font-family:Montserrat,sans-serif;font-weight:700;font-size:15px;color:#f3c7cd;margin-bottom:4px}
+.info p{font-size:16px}
+/* cardapio */
+.mhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:24px;align-items:end}
+.mhead p{color:#f3dfe2;margin-top:10px;max-width:40em}
+.search{width:100%;min-height:48px;font:inherit;font-size:16px;padding:0 16px;border-radius:999px;border:2px solid #fff6;background:#fff;color:#1f1013}
+.chips{position:sticky;top:58px;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin}
+.chip{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:600;font-size:14px;cursor:pointer}
+.chip:hover{border-color:var(--wine)}
+.grp{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,3vw,44px);padding-block:36px;border-bottom:1px solid var(--line)}
+.grp:last-child{border-bottom:0}
+.gside img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;margin-top:14px}
+.gside .ac{font-size:14px;color:var(--soft);margin-top:10px}
+.dish{padding:14px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border-bottom:0}
+.dish h4{margin:0 0 8px;font-size:17px;font-weight:700}
+.pp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.pp div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;text-align:center}
+.pp small{display:block;font-size:13px;color:var(--soft)}
+.pp b{white-space:nowrap;color:var(--price)}
+.pp .sm{display:none}
+.row{display:flex;align-items:baseline;gap:8px;padding:9px 0}
+.row .n{font-weight:600}
+.row .n small{font-weight:500;color:var(--soft)}
+.row .dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px);min-width:16px}
+.row .v{font-weight:700;color:var(--price);white-space:nowrap}
+.sub{font-family:Montserrat,sans-serif;font-weight:700;font-size:15px;color:var(--soft);margin:18px 0 2px}
+.sub:first-child{margin-top:0}
+.empty{padding:40px 0;color:var(--soft)}
+.mfoot{background:var(--card);border-top:1px solid var(--line)}
+.mfoot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between}
+/* historia */
+.hist .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hist h1{font-size:clamp(36px,5vw,60px);margin-bottom:16px}
+.hist p.lead{font-size:18px;color:#f3dfe2}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:43px;top:10px;bottom:10px;width:3px;background:#ffffff55}
+.tl li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:16px;padding:12px 0;position:relative}
+.tl li b{font-family:"Abril Fatface",serif;font-weight:400;font-size:26px;text-align:center;background:var(--wine2);border:2px solid #fff;border-radius:999px;padding:6px 0;position:relative}
+.tl li span{align-self:center;font-weight:500}
+.story{max-width:760px;margin:0 auto;display:grid;gap:20px;font-size:17px}
+.story h2{margin-top:12px}
+.quote{border-left:4px solid var(--blue);padding:4px 0 4px 20px;font-family:"Abril Fatface",serif;font-size:clamp(22px,2.6vw,28px);line-height:1.25}
+.sig{display:flex;gap:20px;align-items:center;margin-top:8px}
+.sig img{width:120px;height:auto;background:var(--wine);padding:14px;border-radius:12px}
+/* contato */
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.cbox h3{font-size:22px}
+.cbox p{color:var(--soft)}
+.cbox .big{font-size:clamp(17px,4.6vw,20px);overflow-wrap:anywhere;font-weight:700;color:var(--ink);white-space:nowrap}
+.cbox .btn{align-self:flex-start;margin-top:auto}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.hours li span:last-child{white-space:nowrap;font-weight:600}
+footer{background:var(--wine2);color:#f3dfe2;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+footer img{width:150px}
+footer b{color:#fff}
+@media(max-width:900px){
+.hero .wrap,.promo .wrap,.hist .wrap{grid-template-columns:minmax(0,1fr)}
+.info .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grp{grid-template-columns:minmax(0,220px) minmax(0,1fr)}
+footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+footer .wrap>img{grid-column:1/-1}
+}
+@media(max-width:600px){
+.top .btn{display:none}
+.brand b{font-size:20px}
+.nav{width:100%;justify-content:space-between}
+.nav a{padding:8px 10px;font-size:14px}
+.chips{top:104px}
+html{scroll-padding-top:170px}
+.hero .logo{width:min(300px,85%);margin-inline:auto}
+.hero h1{text-align:left}
+.stack{height:280px}
+.pcard{grid-template-columns:minmax(0,1fr)}
+.pcard img{min-height:0;aspect-ratio:16/10}
+.feats,.cgrid,.info .wrap,footer .wrap,.mhead{grid-template-columns:minmax(0,1fr)}
+.grp{grid-template-columns:minmax(0,1fr)}
+.gside img{aspect-ratio:16/9}
+.pp{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.pp div{padding:5px 2px}
+.pp b{font-size:13px;letter-spacing:-.02em}
+.pp .lg{display:none}
+.pp .sm{display:inline}
+.tl li{grid-template-columns:76px minmax(0,1fr)}
+.tl::before{left:37px}
+.tl li b{font-size:21px}
+}
+@media(prefers-reduced-motion:no-preference){[data-view].on{animation:in .35s ease-out}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#inicio"><img src="img/peixe.png" alt=""><b>A Traíra</b></a>
+  <nav class="nav" aria-label="Páginas">
+   <a href="#inicio">Início</a><a href="#cardapio">Cardápio</a><a href="#historia">História</a><a href="#contato">Contato</a>
+  </nav>
+  <a class="btn zap js-zap" href="https://wa.me/5581989134165" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>Pedir pelo WhatsApp</a>
+ </div>
+</header>
+
+<main>
+<!-- INÍCIO -->
+<section data-view="inicio">
+ <div class="band stripes hero">
+  <div class="wrap">
+   <div>
+    <img class="logo" src="img/logo.png" alt="Restaurante A Traíra, Aliança, Pernambuco">
+    <h1>A traíra sem espinhas! Tradição desde 1983</h1>
+    <p>Peixes, carnes, caldinhos e petiscos em Aliança, na Mata Norte de Pernambuco. Coma aqui com a família ou peça para viagem pelo WhatsApp.</p>
+    <div class="acts">
+     <a class="btn ghost" href="#cardapio">Ver o cardápio</a>
+     <a class="btn zap js-zap" href="https://wa.me/5581989134165" target="_blank" rel="noopener">Fazer pedido · (81) 98913-4165</a>
+    </div>
+    <span class="since">Mais de 40 anos no mercado · Aceitamos Pix e todos os cartões</span>
+   </div>
+   <div class="stack">
+    <img src="img/traira-coco.jpg" alt="Peixe ao coco na panela">
+    <img src="img/peixe-assado.jpg" alt="Peixe assado">
+    <img src="img/peixe-fritas.jpg" alt="Peixe frito com batata frita">
+   </div>
+  </div>
+ </div>
+
+ <div class="band promo">
+  <div class="wrap">
+   <article class="pcard">
+    <img src="img/traira-coco.jpg" alt="Peixe ao coco na panela">
+    <div class="in">
+     <span class="tag">Todo dia tem</span>
+     <h3>Promoção do dia</h3>
+     <p class="desc">A promoção muda a cada dia. Informe-se no local ou pergunte pelo WhatsApp qual é a de hoje.</p>
+     <a class="btn zap" style="margin-top:auto" href="https://wa.me/5581989134165?text=Ol%C3%A1!%20Qual%20%C3%A9%20a%20promo%C3%A7%C3%A3o%20de%20hoje%3F" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+    </div>
+   </article>
+   <div class="week">
+    <h2>Passe aqui e confira a promoção de hoje</h2>
+    <p class="plead">No restaurante você fica sabendo da promoção do dia e escolhe com calma. Se preferir, chame no WhatsApp antes de sair de casa.</p>
+    <ul class="facts">
+     <li><b>Onde</b><span>Rua 8, nº 38, Vila da Cohab, Aliança, PE</span></li>
+     <li><b>WhatsApp</b><span>(81) 98913-4165</span></li>
+     <li><b>Pagamento</b><span>Pix e todos os cartões</span></li>
+    </ul>
+   </div>
+  </div>
+ </div>
+
+ <div class="band" style="padding-top:0">
+  <div class="wrap">
+   <div class="head"><h2>Os carros-chefes da casa</h2><a class="btn line" href="#cardapio">Cardápio completo</a></div>
+   <div class="feats">
+    <div class="feat"><img src="img/peixe-assado.jpg" alt="Traíra assada"><div><h3>Traíra assada ou ao coco</h3><p>Preparada com cuidado especial, com a retirada de aproximadamente 99% das espinhas. Acompanha arroz, pirão, marisco, camarão, farofa, macaxeira e maionese.</p><span class="from">A partir de R$ 50,00</span></div></div>
+    <div class="feat"><img src="img/pirao.jpg" alt="Caldinho servido na cumbuca"><div><h3>Caldinhos</h3><p>De traíra, marisco, camarão, ova de peixe e feijão, no tamanho normal ou grande. Para abrir o apetite.</p><span class="from">A partir de R$ 5,00</span></div></div>
+    <div class="feat"><img src="img/peixe-fritas.jpg" alt="Petisco de peixe com fritas"><div><h3>Petiscos</h3><p>Traíra assada com salada do P ao XG, tilápia, tambaqui, camarão alho e óleo, carne de sol e filé mignon com fritas.</p><span class="from">A partir de R$ 15,00</span></div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="band stripes info">
+  <div class="wrap">
+   <div><h3>Endereço</h3><p>Rua 8, nº 38, Vila da Cohab<br>Aliança, PE</p></div>
+   <div><h3>Horário</h3><p class="js-hours-short">Consulte pelo WhatsApp</p></div>
+   <div><h3>Pagamento</h3><p>Pix e todos os cartões<br>Embalagem para viagem: R$ 5,00</p></div>
+   <a class="btn ghost" href="#contato">Como chegar</a>
+  </div>
+ </div>
+</section>
+
+<!-- CARDÁPIO -->
+<section data-view="cardapio">
+ <div class="band stripes">
+  <div class="wrap mhead">
+   <div>
+    <h1 style="font-size:clamp(36px,5vw,56px)">Cardápio</h1>
+    <p>Pratos servidos para 1 a 5 pessoas. Para viagem, cobramos R$ 5,00 pela embalagem. Peça pelo WhatsApp (81) 98913-4165.</p>
+   </div>
+   <label><span style="display:block;font-weight:600;margin-bottom:6px">Buscar no cardápio</span><input class="search" id="q" type="search" placeholder="Ex.: traíra, camarão, pudim" autocomplete="off"></label>
+  </div>
+ </div>
+ <nav class="chips" id="chips" aria-label="Seções do cardápio"></nav>
+ <div class="band" style="padding-top:8px"><div class="wrap" id="menu"></div></div>
+ <div class="band mfoot">
+  <div class="wrap">
+   <p><b>Aceitamos Pix e todos os cartões.</b> Preços conforme o cardápio impresso da casa.</p>
+   <a class="btn zap js-zap" href="https://wa.me/5581989134165" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+  </div>
+ </div>
+</section>
+
+<!-- HISTÓRIA -->
+<section data-view="historia">
+ <div class="band stripes hist">
+  <div class="wrap">
+   <div>
+    <h1>Uma história de tradição desde 1983</h1>
+    <p class="lead">Dedicação e reconhecimento que começaram num pequeno barzinho e hoje atravessam gerações em Aliança.</p>
+   </div>
+   <ol class="tl">
+    <li><b>1983</b><span>Tião abre um pequeno barzinho em Aliança</span></li>
+    <li><b>Traíra</b><span>A traíra com cerca de 99% das espinhas retiradas vira o carro-chefe</span></li>
+    <li><b>Hoje</b><span>Destaque na gastronomia da Mata Norte de Pernambuco</span></li>
+    <li><b>40+</b><span>Mais de 40 anos de história e compromisso com os clientes</span></li>
+   </ol>
+  </div>
+ </div>
+ <div class="band">
+  <div class="story">
+   <p>A história do Restaurante A Traíra começou em 1983, pelas mãos de <b>Sebastião Marques Pereira</b>, carinhosamente conhecido como <b>Tião</b>. Ele deu início a esse sonho com um pequeno barzinho, movido pela vontade de trabalhar, empreender e oferecer um bom atendimento à comunidade.</p>
+   <h2>A traíra que virou marca da casa</h2>
+   <p>Ao longo desses anos, construímos uma identidade própria. O grande destaque é a nossa tradicional traíra, preparada com um cuidado especial, com a retirada de aproximadamente 99% das espinhas. Esse prato se tornou um dos grandes carros-chefes da casa e uma das marcas mais reconhecidas do nosso restaurante.</p>
+   <h2>Referência na Mata Norte</h2>
+   <p>Hoje, o Restaurante A Traíra ocupa um lugar de destaque na gastronomia da região da Mata Norte de Pernambuco, reconhecido pelo seu trabalho, sua trajetória e sua contribuição para o desenvolvimento gastronômico local.</p>
+   <p class="quote">São mais de 40 anos de história, conquistas e compromisso com nossos clientes. Uma história que começou pequena, mas que cresceu sem perder suas raízes.</p>
+   <div class="sig"><img src="img/logo.png" alt=""><p><b>Restaurante A Traíra</b><br>Desde 1983, uma história que atravessa gerações e continua fazendo história.</p></div>
+   <p><a class="btn line" href="#cardapio">Conheça o cardápio</a></p>
+  </div>
+ </div>
+</section>
+
+<!-- CONTATO -->
+<section data-view="contato">
+ <div class="band stripes">
+  <div class="wrap">
+   <h1 style="font-size:clamp(36px,5vw,56px)">Contato e horários</h1>
+   <p style="color:#f3dfe2;margin-top:10px;max-width:40em">Venha comer com a gente em Aliança ou faça seu pedido para viagem pelo WhatsApp.</p>
+  </div>
+ </div>
+ <div class="band">
+  <div class="wrap">
+   <div class="cgrid" style="margin-top:0">
+    <div class="cbox"><h3>Pedidos e reservas</h3><p>WhatsApp</p><span class="big">(81) 98913-4165</span><a class="btn zap js-zap" href="https://wa.me/5581989134165" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+    <div class="cbox"><h3>Endereço</h3><p>Rua 8, nº 38, Vila da Cohab<br>Aliança, PE · CEP 55890-000</p><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+A+Tra%C3%ADra+Rua+8+38+Alian%C3%A7a+PE" target="_blank" rel="noopener">Abrir no Google Maps</a></div>
+    <div class="cbox"><h3>Instagram</h3><p>Fotos dos pratos e novidades</p><span class="big">@restauranteatraira40</span><a class="btn line" href="https://www.instagram.com/restauranteatraira40/" target="_blank" rel="noopener">Seguir no Instagram</a></div>
+    <div class="cbox"><h3>Horário de funcionamento</h3><ul class="hours" id="hours"></ul></div>
+    <div class="cbox"><h3>Pagamento</h3><p>Aceitamos Pix e todos os cartões.</p><p>Para viagem, cobramos R$ 5,00 pela embalagem.</p></div>
+    <div class="cbox"><h3>Cardápio</h3><p>Peixes, carnes, caldinhos, petiscos, sobremesas e bebidas, com todos os preços.</p><a class="btn line" href="#cardapio">Ver o cardápio</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <img src="img/logo.png" alt="Restaurante A Traíra">
+  <p><b>Restaurante A Traíra</b><br>Rua 8, nº 38, Vila da Cohab, Aliança, PE<br>Desde 1983</p>
+  <p><b>WhatsApp</b> (81) 98913-4165<br><b>Instagram</b> <a href="https://www.instagram.com/restauranteatraira40/" target="_blank" rel="noopener">@restauranteatraira40</a><br>Pix e todos os cartões</p>
+ </div>
+</footer>
+
+<script>
+{
+// ====== EDITE AQUI ======
+// Horários: deixe null para mostrar "Consulte pelo WhatsApp".
+// Exemplo: const HORARIOS = [["Segunda","Fechado"],["Terça a sexta","11h às 15h"],["Sábado e domingo","11h às 16h"]];
+const HORARIOS = null;
+
+// ========================
+
+const P1=["1","2","3","4","5"];
+const AC_PEIXE="Acompanha arroz, pirão, marisco, camarão, farofa, macaxeira e maionese.";
+const AC_CARNE="Acompanha arroz, feijão (preto ou mulatinho), farofa, macaxeira frita e maionese.";
+const MENU=[
+ {id:"peixes",n:"Peixes",img:"traira-coco.jpg",ac:AC_PEIXE,pp:[
+  ["Traíra assada ou ao coco",[50,90,150,190,220]],
+  ["Tilápia frita ou ao coco",[45,85,130,170,200]],
+  ["Filé de tilápia",[50,90,150,190,220]],
+  ["Filé de merluza",[45,85,130,170,190]],
+  ["Costela de tambaqui",[45,85,130,170,190]]]},
+ {id:"carnes",n:"Carnes",img:"file-mignon.jpg",ac:AC_CARNE,pp:[
+  ["Filé mignon",[50,90,150,190,220]],
+  ["Carne de sol",[45,85,130,160,190]],
+  ["Maminha",[45,90,140,170,200]],
+  ["Filé de peito",[40,80,110,140,170]]]},
+ {id:"caldinhos",n:"Caldinhos",img:"pirao.jpg",it:[
+  ["Traíra",5],["Traíra (grande)",10],["Marisco",6],["Marisco (grande)",12],["Camarão",6],["Camarão (grande)",12],["Ova de peixe",10],["Feijão (preto ou mulatinho)",8]]},
+ {id:"petiscos",n:"Petiscos",img:"petisco.jpg",ac:"A traíra assada ou ao coco de petisco vem com 1 acompanhamento: marisco, camarão, macaxeira ou farofa.",subs:[
+  ["Traíra assada com salada",[["Pequena (P)",30],["Média (M)",55],["Grande (G)",75],["Extra grande (XG)",95]]],
+  ["Peixes",[["Traíra assada ou ao coco",40],["Traíra assada com fritas",45],["Tilápia com saladas",30],["Tilápia com fritas",40],["Tambaqui com saladas",30],["Tambaqui com fritas",40],["Filé de tilápia com fritas",45],["Filé de merluza com fritas",35],["Camarão alho e óleo","sem casca",40],["Ova de peixe",15],["Salada simples",15]]],
+  ["Carnes",[["Carne de sol com fritas",35],["Maminha com fritas",40],["Filé mignon com fritas",45]]]]},
+ {id:"porcoes",n:"Porções",img:"feijao.jpg",subs:[
+  ["Acompanhamentos",[["Arroz (P)",10],["Arroz (M)",15],["Arroz (G)",20],["Pirão (P)",15],["Pirão (M)",20],["Pirão (G)",30],["Feijão preto",15],["Feijão mulatinho",15],["Feijão verde",20],["Macaxeira frita",10],["Batata frita",18],["Salada simples",15],["Marisco","porção única",15],["Camarão","porção única",15],["Ova de peixe",15]]],
+  ["Carnes",[["Filé de peito",18],["Carne de sol",23],["Maminha",25],["Filé mignon",30]]]]},
+ {id:"sobremesas",n:"Sobremesas",img:"pudim.jpg",it:[
+  ["Doce de leite",6],["Doce de goiaba",8],["Pudim",12],["Cocada com sorvete",15],["Bolo de chocolate com sorvete",15],["Queijo coalho com mel de engenho",16]]},
+ {id:"sucos",n:"Sucos",img:"sucos.jpg",it:[
+  ["Copo",8],["Jarra pequena",18],["Jarra grande",24],["Jarra pequena de limão",18],["Jarra grande de limão",24]]},
+ {id:"bebidas",n:"Cervejas e bebidas",img:"limonada.jpg",subs:[
+  ["Cervejas",[["Original","600 ml",13],["Brahma","600 ml",12],["Skol Puro Malte","600 ml",12],["Budweiser","long neck",11],["Stella Artois","long neck",11],["Heineken","long neck",12],["Heineken 0,0%","long neck",11]]],
+  ["Refrigerantes",[["Coca-Cola","lata",7],["Fanta","lata",7],["Guaraná","lata",7],["Água tônica","lata",7],["Coca-Cola","1 litro",13],["Guaraná","1 litro",13]]],
+  ["Sem álcool",[["Água sem gás",4],["Água com gás",6],["Água de coco","pequena",6],["H2O",6],["Red Bull","pequeno",14],["Red Bull","médio",18]]]]},
+ {id:"destilados",n:"Destilados",img:"whisky.jpg",subs:[
+  ["Dose de whisky",[["Teacher's",8],["Black & White",9],["Johnnie Walker",11],["Old Parr",14],["Chivas",14],["Jack Daniel's",16],["Johnnie Walker Red Label",16]]],
+  ["Dose de vodka e drinks",[["Slova",4],["Natasha",5],["Orloff",5],["Skyy",5],["Smirnoff",6],["Montilla",6],["Absolut",10],["Caipirinha",12],["Caipirosca",14]]],
+  ["Aguardente",[["Pitu",3],["Água Doce / Matuta tradicional",5],["Matuta especial",8],["Garrafa de aguardente","consultar"]]],
+  ["Vinho e licor",[["Taça de vinho suave",9],["Garrafa de vinho","suave ou seco","consultar"],["Licor","taça",7]]]]}
+];
+
+const brl=v=>typeof v==="number"?"R$ "+v.toFixed(2).replace(".",","):"Consultar";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+
+// horários
+const hEl=document.getElementById("hours");
+if(HORARIOS)hEl.innerHTML=HORARIOS.map(h=>`<li><span>${esc(h[0])}</span><span>${esc(h[1])}</span></li>`).join("");else hEl.outerHTML=`<p>Confirme o horário de hoje pelo WhatsApp (81) 98913-4165.</p>`;
+if(HORARIOS)document.querySelectorAll(".js-hours-short").forEach(e=>e.textContent=HORARIOS.map(h=>h[0]+": "+h[1]).join(" · "));
+
+// cardápio
+const row=it=>{const [n,a,b]=it;const extra=it.length===3?a:null;const v=it.length===3?b:a;return `<div class="row" data-s="${esc(norm(n+" "+(extra||"")))}"><span class="n">${esc(n)}${extra?` <small>${esc(extra)}</small>`:""}</span><span class="dots"></span><span class="v">${brl(v)}</span></div>`};
+const grp=g=>{
+ let body="";
+ if(g.pp)body=g.pp.map(([n,ps])=>`<div class="dish" data-s="${esc(norm(n))}"><h4>${esc(n)}</h4><div class="pp">${ps.map((v,i)=>`<div><small><span class="lg">${P1[i]} ${i?"pessoas":"pessoa"}</span><span class="sm">Para ${P1[i]}</span></small><b>${brl(v)}</b></div>`).join("")}</div></div>`).join("");
+ if(g.it)body=g.it.map(row).join("");
+ if(g.subs)body=g.subs.map(([t,its])=>`<div class="sg"><h4 class="sub">${esc(t)}</h4>${its.map(row).join("")}</div>`).join("");
+ return `<section class="grp" id="m-${g.id}"><div class="gside"><h2>${esc(g.n)}</h2>${g.ac?`<p class="ac">${esc(g.ac)}</p>`:""}<img src="img/${g.img}" alt="" loading="lazy"></div><div class="gbody">${body}</div></section>`;
+};
+const menuEl=document.getElementById("menu");
+menuEl.innerHTML=MENU.map(grp).join("")+`<p class="empty" id="none" hidden>Nada encontrado. Tente outra palavra ou chame no WhatsApp.</p>`;
+document.getElementById("chips").innerHTML=MENU.map(g=>`<button class="chip" type="button" data-go="m-${g.id}">${esc(g.n)}</button>`).join("");
+document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)document.getElementById(b.dataset.go).scrollIntoView({behavior:"smooth",block:"start"})});
+document.getElementById("q").addEventListener("input",e=>{
+ const q=norm(e.target.value.trim());let any=false;
+ menuEl.querySelectorAll(".grp").forEach(g=>{
+  let n=0;g.querySelectorAll("[data-s]").forEach(r=>{const ok=!q||r.dataset.s.includes(q)||norm(g.querySelector("h2").textContent).includes(q);r.hidden=!ok;if(ok)n++});
+  g.querySelectorAll(".sg").forEach(s=>s.hidden=!s.querySelector("[data-s]:not([hidden])"));
+  g.hidden=!n;if(n)any=true;
+ });
+ document.getElementById("none").hidden=any;
+});
+
+// páginas
+const VIEWS=["inicio","cardapio","historia","contato"];
+const show=()=>{
+ const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"inicio";
+ document.querySelectorAll("[data-view]").forEach(s=>s.classList.toggle("on",s.dataset.view===v));
+ document.querySelectorAll(".nav a").forEach(a=>{if(a.getAttribute("href")==="#"+v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+ const titles={inicio:"Restaurante A Traíra",cardapio:"Cardápio · A Traíra",historia:"Nossa história · A Traíra",contato:"Contato · A Traíra"};
+ document.title=titles[v];
+ window.scrollTo(0,0);
+};
+window.addEventListener("hashchange",show);
+show();
+}
+</script>
+</body>
+</html>
